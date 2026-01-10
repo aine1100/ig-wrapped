@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "fix": "next lint --fix"
   },
@@ -15,7 +15,7 @@
     "@radix-ui/react-slot": "^1.2.4",
     "@sentry/nextjs": "^10.30.0",
     "@tailwindcss/typography": "^0.5.9",
-    "@types/node": "20.2.0",
+    "@types/node": "20.19.27",
     "@types/react": "18.2.6",
     "@types/react-dom": "18.2.4",
     "@types/seedrandom": "^3.0.5",

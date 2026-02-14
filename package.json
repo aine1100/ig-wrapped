@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "fix": "next lint --fix"
   },
@@ -26,7 +26,7 @@
     "dayjs": "^1.11.7",
     "debug": "^4.3.4",
     "emoji-regex": "^10.3.0",
-    "eslint": "9.0.0",
+    "eslint": "10.0.0",
     "eslint-config-next": "15.5.9",
     "eslint-plugin-unused-imports": "^2.0.0",
     "framer-motion": "^12.26.2",
